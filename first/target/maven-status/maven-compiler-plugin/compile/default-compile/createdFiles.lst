@@ -1,6 +1,8 @@
 GreetServlet.class
 SharedFieldServlet.class
+KorServlet.class
 LifeCycleServlet.class
+EchoServlet.class
 InfoServlet.class
 EncodingServlet.class
 ParamServlet.class

@@ -2,16 +2,16 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <title>인사말 폼</title>
+    <title>GET과 POST 비교</title>
 </head>
 <body>
-    <h1>인사말 폼</h1>
-    <form action="greet" method="get">
-        <p>이름 (GET) <input type="text" name="name" value="김철수"></p>
+    <h1>같은 폼, 다른 method</h1>
+    <form action="kor" method="get">
+        <p>제목 <input type="text" name="name" value="홍길동"></p>
         <p><button type="submit">GET으로 보내기</button></p>
     </form>
-    <form action="greet" method="post">
-        <p>이름 (POST) <input type="text" name="name" value="이영희"></p>
+    <form action="kor" method="post">
+        <p>이름 <input type="text" name="name" value="홍길동"></p>
         <p><button type="submit">POST로 보내기</button></p>
     </form>
     <p><a href="./">처음으로</a></p>
