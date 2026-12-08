@@ -2,12 +2,17 @@ OrderDoneServlet.class
 GreetServlet.class
 SharedFieldServlet.class
 LifeCycleServlet.class
+PartServlet.class
 RedirectServlet.class
 EchoServlet.class
 InfoServlet.class
 OrderServlet.class
 ParamServlet.class
 MappingServlet.class
+CookieServlet.class
+ScopeServlet.class
+ConfigServlet.class
+PageServlet.class
 KorServlet.class
 EncodingServlet.class
 TargetServlet.class
