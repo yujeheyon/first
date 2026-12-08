@@ -16,6 +16,7 @@ PageServlet.class
 KorServlet.class
 EncodingServlet.class
 TargetServlet.class
+SessionInfoServlet.class
 HelloServlet.class
 Order.class
 OrderStore.class
